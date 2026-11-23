@@ -1,0 +1,12 @@
+{
+    "arch": "x86_64",
+    "data-layout": "el",
+    "exec_mode": "system",
+    "rust-target": "x86_64-unknown-none",
+    "build-std": ["core", "alloc"],
+    "linker": "linker",
+    "linker-flavor": "ld.lld",
+    "panic": "abort",
+    "target-features": "+crt-mesa",
+    "description": "Custom UEFI target for Sabi OS"
+}

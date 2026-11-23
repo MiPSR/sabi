@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+members = [
+    "kernel",
+    "loader",
+    "userland",
+]
+
+[workspace.dependencies]
+# No external crates allowed as per constraints.
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+opt-level = "s"
